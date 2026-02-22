@@ -1,0 +1,133 @@
+/* Dark Theme for Audio Player */
+.root {
+    -fx-background-color: #1a1a1a;
+    -fx-font-family: 'Segoe UI', 'Helvetica', 'Arial', sans-serif;
+}
+
+/* Main Layout */
+.sidebar {
+    -fx-background-color: #2d2d2d;
+    -fx-padding: 20;
+    -fx-spacing: 15;
+}
+
+.content-area {
+    -fx-background-color: #1a1a1a;
+    -fx-padding: 20;
+}
+
+.header-label {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+.section-label {
+    -fx-text-fill: #b3b3b3;
+    -fx-font-size: 12px;
+    -fx-font-weight: 600;
+    -fx-padding: 10 0 5 0;
+}
+
+.search-box {
+    -fx-background-color: #3d3d3d;
+    -fx-background-radius: 20;
+    -fx-padding: 10 15;
+    -fx-text-fill: #ffffff;
+    -fx-prompt-text-fill: #808080;
+}
+
+.action-button {
+    -fx-background-color: #1db954;
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-padding: 10 20;
+    -fx-background-radius: 20;
+    -fx-cursor: hand;
+}
+
+.action-button:hover {
+    -fx-background-color: #1ed760;
+}
+
+.secondary-button {
+    -fx-background-color: #3d3d3d;
+    -fx-text-fill: #ffffff;
+    -fx-padding: 8 16;
+    -fx-background-radius: 15;
+    -fx-cursor: hand;
+}
+
+.player-controls {
+    -fx-background-color: #2d2d2d;
+    -fx-padding: 15 30;
+}
+
+.play-button {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #1a1a1a;
+    -fx-font-size: 18px;
+    -fx-padding: 12 20;
+    -fx-background-radius: 25;
+    -fx-cursor: hand;
+}
+
+.control-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #b3b3b3;
+    -fx-font-size: 20px;
+    -fx-padding: 8;
+    -fx-cursor: hand;
+}
+
+.control-button:hover {
+    -fx-text-fill: #ffffff;
+}
+
+.progress-bar .track {
+    -fx-background-color: #3d3d3d;
+}
+
+.progress-bar .bar {
+    -fx-background-color: #1db954;
+}
+
+.time-label {
+    -fx-text-fill: #b3b3b3;
+    -fx-font-size: 11px;
+}
+
+.volume-slider .track {
+    -fx-background-color: #3d3d3d;
+}
+
+.volume-slider .thumb {
+    -fx-background-color: #ffffff;
+}
+
+.playlist-view {
+    -fx-background-color: #2d2d2d;
+    -fx-background-radius: 10;
+}
+
+.playlist-view .list-cell {
+    -fx-background-color: #2d2d2d;
+    -fx-text-fill: #ffffff;
+    -fx-padding: 10 15;
+}
+
+.playlist-view .list-cell:hover {
+    -fx-background-color: #3d3d3d;
+}
+
+.playlist-view .list-cell:selected {
+    -fx-background-color: #404040;
+    -fx-border-color: #1db954;
+    -fx-border-width: 0 0 0 3;
+}
+
+.album-art-display {
+    -fx-effect: dropshadow(three-pass-box, rgba(29,185,84,0.2), 20, 0, 0, 0);
+    -fx-background-radius: 10;
+}

@@ -1,0 +1,54 @@
+# Compiled files
+*.class
+target/
+*.jar
+*.war
+*.ear
+*.log
+
+# IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+*.prefs
+*.swp
+*~
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Maven logs
+log/
+logs/
+
+# Eclipse
+.metadata
+bin/
+tmp/
+*.bak
+local.properties
+.loadpath
+
+# NetBeans
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+nbactions.xml
+nb-configuration.xml
+
+# Application specific
+backend/application.properties
+frontend/src/main/resources/config.properties
+*.orig
+
+# Keep screenshots directory but not the images (add them manually if needed)
+screenshots/
+!screenshots/README.md
